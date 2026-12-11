@@ -1,5 +1,9 @@
 🌐 **EN** | [ES](README.es.md)
 
+<p align="center">
+  <img src="banner_juan_ai_engineer.jpeg" alt="Juan de la Fuente - Data & AI Engineer banner" width="100%">
+</p>
+
 # Juan de la Fuente
 
 **Data & AI Engineer · Intelligent Data Products**
